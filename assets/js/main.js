@@ -264,6 +264,84 @@
           </p>
         `,
         },
+        {
+            title: "Stock Market Prediction",
+            type: "Machine Learning",
+            client: "Personal",
+            project_link: "#",
+            description: "Linear regression analysis for stock market trend prediction using historical market data from 2010 to 2021.",
+            image: "assets/img/screenshots/Jupyter.png",
+            id: "stock-prediction",
+            techStack: ["Python", "Pandas", "Scikit-learn", "Linear Regression", "Jupyter"],
+            filterClass: "filter-mlai",
+            detail_title: "Stock Market Prediction – Linear Regression",
+            detail_description: `<p>Historical stock-market forecasting project covering data preparation, feature analysis, linear regression modeling, and visual performance evaluation.</p><p><strong>Tech Stack:</strong> Python · Pandas · Scikit-learn · Jupyter<br><strong>Status:</strong> Complete – Research Project</p>`
+        },
+        {
+            title: "House Price Prediction",
+            type: "Machine Learning",
+            client: "Personal",
+            project_link: "#",
+            description: "Regression system for estimating residential property prices from structured housing features.",
+            image: "assets/img/screenshots/Jupyter.png",
+            id: "house-price",
+            techStack: ["Python", "Pandas", "Scikit-learn", "Regression"],
+            filterClass: "filter-mlai",
+            detail_title: "House Price Prediction System",
+            detail_description: `<p>End-to-end supervised learning project for housing price estimation, including exploratory analysis, preprocessing, model training, and evaluation.</p><p><strong>Tech Stack:</strong> Python · Pandas · Scikit-learn<br><strong>Status:</strong> Complete – Research Project</p>`
+        },
+        {
+            title: "Diabetes Detection",
+            type: "Machine Learning",
+            client: "Personal",
+            project_link: "#",
+            description: "Support Vector Machine classifier for predicting diabetes risk from medical diagnostic measurements.",
+            image: "assets/img/screenshots/Jupyter.png",
+            id: "diabetes-svm",
+            techStack: ["Python", "SVM", "Scikit-learn", "Pandas"],
+            filterClass: "filter-mlai",
+            detail_title: "Diabetes Detection – Support Vector Machine",
+            detail_description: `<p>Medical classification project using a Support Vector Machine to identify diabetes outcomes from patient diagnostic data.</p><p><strong>Tech Stack:</strong> Python · SVM · Scikit-learn · Pandas<br><strong>Status:</strong> Complete – Research Project</p>`
+        },
+        {
+            title: "KNN Classification Suite",
+            type: "Machine Learning",
+            client: "Personal",
+            project_link: "#",
+            description: "K-Nearest Neighbors and decision-tree experiments across multiple classification datasets.",
+            image: "assets/img/screenshots/Jupyter.png",
+            id: "knn-suite",
+            techStack: ["Python", "KNN", "Decision Tree", "Scikit-learn"],
+            filterClass: "filter-mlai",
+            detail_title: "KNN and Decision Tree Classification Suite",
+            detail_description: `<p>A collection of classification experiments comparing K-Nearest Neighbors and Decision Tree approaches for iris and lung-cancer datasets.</p><p><strong>Tech Stack:</strong> Python · KNN · Decision Trees · Scikit-learn<br><strong>Status:</strong> Complete – Research Project</p>`
+        },
+        {
+            title: "Spam Detection with NLP",
+            type: "NLP / Machine Learning",
+            client: "Personal",
+            project_link: "#",
+            description: "Natural language classification pipeline for identifying spam messages.",
+            image: "assets/img/screenshots/Jupyter.png",
+            id: "spam-nlp",
+            techStack: ["Python", "NLTK", "Scikit-learn", "NLP"],
+            filterClass: "filter-mlai",
+            detail_title: "Spam Detector – NLP Classification",
+            detail_description: `<p>Text-classification project covering preprocessing, feature extraction, model training, and spam/ham prediction.</p><p><strong>Tech Stack:</strong> Python · NLP · NLTK · Scikit-learn<br><strong>Status:</strong> Complete – Research Project</p>`
+        },
+        {
+            title: "News Scraper",
+            type: "Data Engineering",
+            client: "Personal",
+            project_link: "#",
+            description: "Automated news collection and dataset creation pipeline for analysis and machine-learning workflows.",
+            image: "assets/img/screenshots/api.jpeg",
+            id: "news-scraper",
+            techStack: ["Python", "Web Scraping", "Pandas", "Datasets"],
+            filterClass: "filter-api",
+            detail_title: "News Scraper and Dataset Pipeline",
+            detail_description: `<p>Python-based web scraping workflow for collecting, structuring, and exporting news content into reusable datasets.</p><p><strong>Tech Stack:</strong> Python · Web Scraping · Pandas<br><strong>Status:</strong> Complete – Data Project</p>`
+        },
     ];
 
     const professionalProjects = [
@@ -295,7 +373,7 @@
             `,
         },
         {
-            title: "Law Firm Management System",
+            title: "ApplyLaw",
             type: "Enterprise Software",
             client: "Fovty Solutions",
             project_link: "https://www.vakilbench.com/",
@@ -303,7 +381,7 @@
             image: "",
             id: "law-firm",
             techStack: ["Laravel", "MySQL", "REST API", "Bootstrap"],
-            detail_title: "Law Firm Management System – Legal Practice Platform",
+            detail_title: "ApplyLaw – Legal Practice Platform",
             detail_description: `
               <p>A comprehensive legal practice management system designed to streamline case management, document handling, and client communications for a legal services firm.</p>
               <ul>
@@ -318,6 +396,32 @@
               <p><strong>Key Challenge:</strong> Implementing strict data privacy compliance while maintaining ease of access for authorized personnel.</p>
               <p><strong>Tech Stack:</strong> Laravel · MySQL · REST API · Bootstrap<br>
               <strong>Company:</strong> Fovty Solutions — <em>NDA Protected</em></p>
+            `,
+        },
+        {
+            title: "Hotelaro",
+            type: "Hospitality / PMS",
+            client: "Fovty Solutions",
+            project_link: "#",
+            description: "Multi-property hospitality platform for inventory, direct bookings, OTA synchronization, front-desk operations, billing, and POS.",
+            image: "",
+            id: "hotelaro",
+            techStack: ["Laravel", "PHP", "MySQL", "Redis", "REST API", "AJAX"],
+            detail_title: "Hotelaro – Multi-Property Hospitality Platform",
+            detail_description: `
+              <p>A property management system built for real-time hospitality operations across rooms, guests, reservations, billing, and restaurant services.</p>
+              <ul>
+                <li><strong>Room Inventory:</strong> Live availability and reservation management across room types and properties</li>
+                <li><strong>Direct Booking Engine:</strong> Guest-facing reservation workflows with availability validation</li>
+                <li><strong>OTA Synchronization:</strong> Channel coordination for external booking sources</li>
+                <li><strong>Front-Desk Operations:</strong> Check-in, check-out, guest profiles, and folio management</li>
+                <li><strong>Billing & Folios:</strong> Consolidated guest charges, taxes, payments, and invoicing</li>
+                <li><strong>Restaurant POS:</strong> Service ordering and billing connected to the property workflow</li>
+                <li><strong>High-Concurrency Availability:</strong> Redis-backed lookups to reduce contention for real-time room data</li>
+              </ul>
+              <p><strong>Tech Stack:</strong> Laravel · PHP · MySQL · Redis · REST API · AJAX<br>
+              <strong>Company:</strong> Fovty Solutions — <em>NDA Protected</em></p>
+              <p class="text-danger fw-semibold">⚠ This service is currently offline — no live link available.</p>
             `,
         },
         {
@@ -374,7 +478,7 @@
             `,
         },
         {
-            title: "Business Idea Marketplace",
+            title: "DealRockets",
             type: "Marketplace Platform",
             client: "Fovty Solutions",
             project_link: "#",
@@ -382,7 +486,7 @@
             image: "",
             id: "idea-marketplace",
             techStack: ["Node.js", "React", "MongoDB", "Stripe API"],
-            detail_title: "Business Idea Marketplace – Two-Sided Idea Trading Platform",
+            detail_title: "DealRockets – Two-Sided Startup Concept Marketplace",
             detail_description: `
               <p>A two-sided marketplace where entrepreneurs can list, browse, and purchase startup concepts and business ideas — with escrow payments and IP protection built in.</p>
               <ul>
