@@ -4,9 +4,15 @@
 <head>
     <meta charset="utf-8" />
     <meta content="width=device-width, initial-scale=1.0" name="viewport" />
-    <title>Index - Janish Pancholi Website</title>
+    <title>Janish Pancholi | Full-Stack Software Developer</title>
     <meta content="Janish Pancholi is a full-stack engineer building scalable web applications, AI integrations, automation, and enterprise platforms." name="description" />
     <meta content="Janish Pancholi, full stack engineer, React, Node.js, Laravel, Django, AI, automation, portfolio" name="keywords" />
+    <meta property="og:title" content="Janish Pancholi | Full-Stack Software Developer" />
+    <meta property="og:description" content="Full-stack engineer building scalable web applications, AI integrations, automation, and enterprise platforms." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://janish-1.github.io/Portfolio-website/" />
+    <meta property="og:image" content="https://janish-1.github.io/Portfolio-website/assets/img/background.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
 
     <!-- Favicons -->
     <link href="assets/img/favicon_io/favicon.ico" rel="icon" />
@@ -34,7 +40,8 @@
 
 <body class="index-page">
     <header id="header" class="header dark-background d-flex flex-column">
-        <i class="header-toggle d-xl-none bi bi-list"></i>
+        <button type="button" class="header-toggle d-xl-none bi bi-list" aria-label="Open navigation"
+            aria-controls="navmenu" aria-expanded="false"></button>
 
         <div class="profile-img">
             <!-- <img
@@ -51,14 +58,18 @@
         </a>
 
         <div class="social-links text-center">
-            <a href="https://github.com/Janish-1" class="github" target="_blank"><i class="bi bi-github"></i></a>
-            <a href="https://www.kaggle.com/justaanalyser" class="kaggle" target="_blank"><i class="bi bi-bar-chart-line"></i></a>
+            <a href="https://github.com/Janish-1" class="github" target="_blank" rel="noopener noreferrer"
+                aria-label="GitHub"><i class="bi bi-github" aria-hidden="true"></i></a>
+            <a href="https://www.kaggle.com/justaanalyser" class="kaggle" target="_blank"
+                rel="noopener noreferrer" aria-label="Kaggle"><i class="bi bi-bar-chart-line"
+                    aria-hidden="true"></i></a>
             <!-- <a href="#" class="twitter"><i class="bi bi-twitter-x"></i></a>
                     <a href="#" class="facebook"><i class="bi bi-facebook"></i></a>
                     <a href="#" class="instagram"><i class="bi bi-instagram"></i></a>
                     <a href="#" class="google-plus"><i class="bi bi-skype"></i></a> -->
-            <a href="https://www.linkedin.com/in/janish-pancholi-917189173/" class="linkedin" target="_blank"><i
-                    class="bi bi-linkedin"></i></a>
+            <a href="https://www.linkedin.com/in/janish-pancholi-917189173/" class="linkedin" target="_blank"
+                rel="noopener noreferrer" aria-label="LinkedIn"><i class="bi bi-linkedin"
+                    aria-hidden="true"></i></a>
         </div>
 
         <nav id="navmenu" class="navmenu">
@@ -102,7 +113,6 @@
                 <p>
                     I'm
                     <span class="typed" data-typed-items="Full-Stack Engineer, Developer, Freelancer, AI Engineer">Full-Stack Engineer</span><span
-                        class="typed-cursor typed-cursor--blink" aria-hidden="true"></span><span
                         class="typed-cursor typed-cursor--blink" aria-hidden="true"></span>
                 </p>
             </div>
@@ -192,19 +202,7 @@
         <section id="stats" class="stats section">
             <div class="container" data-aos="fade-up" data-aos-delay="100">
                 <div class="row gy-4">
-                    <div class="col-lg-3 col-md-6">
-                        <div class="stats-item">
-                            <i class="bi bi-emoji-smile"></i>
-                            <span data-purecounter-start="0" data-purecounter-end="0" data-purecounter-duration="1"
-                                class="purecounter"></span>
-                            <p>
-                                <strong>Happy Clients</strong> <span></span>
-                            </p>
-                        </div>
-                    </div>
-                    <!-- End Stats Item -->
-
-                    <div class="col-lg-3 col-md-6">
+                    <div class="col-lg-6 col-md-6">
                         <div class="stats-item">
                             <i class="bi bi-journal-richtext"></i>
                             <span data-purecounter-start="0" data-purecounter-end="11" data-purecounter-duration="1"
@@ -214,20 +212,7 @@
                     </div>
                     <!-- End Stats Item -->
 
-                    <div class="col-lg-3 col-md-6">
-                        <div class="stats-item">
-                            <i class="bi bi-headset"></i>
-                            <span data-purecounter-start="0" data-purecounter-end="0" data-purecounter-duration="1"
-                                class="purecounter"></span>
-                            <p>
-                                <strong>Hours Of Support</strong>
-                                <span></span>
-                            </p>
-                        </div>
-                    </div>
-                    <!-- End Stats Item -->
-
-                    <div class="col-lg-3 col-md-6">
+                    <div class="col-lg-6 col-md-6">
                         <div class="stats-item">
                             <i class="bi bi-code"></i>
                             <span data-purecounter-start="0" data-purecounter-end="90" data-purecounter-duration="1"
@@ -450,7 +435,8 @@
                 <div class="resume-title-wrapper">
                     <h2>Resume</h2>
                     <a href="Full Stack Resume.pdf" target="_blank" class="resume-download-link"
-                        title="View Resume">
+                        title="View Resume" aria-label="View or download resume (PDF)"
+                        rel="noopener noreferrer">
                         <i class="bi bi-link-45deg"></i>
                     </a>
                 </div>
@@ -832,9 +818,7 @@
                             <i class="bi bi-window-stack"></i>
                         </div>
                         <div>
-                            <h4 class="title">
-                                <a href="#" class="stretched-link">Full Stack Web Development</a>
-                            </h4>
+                            <h4 class="title">Full Stack Web Development</h4>
                             <p class="description">
                                 End-to-end development of web applications — from backend logic
                                 and APIs to responsive, user-friendly frontend interfaces.
@@ -848,9 +832,7 @@
                             <i class="bi bi-gear"></i>
                         </div>
                         <div>
-                            <h4 class="title">
-                                <a href="#" class="stretched-link">Backend Automation</a>
-                            </h4>
+                            <h4 class="title">Backend Automation</h4>
                             <p class="description">
                                 Automation of repetitive tasks, background jobs, and data workflows
                                 using Python and API-driven integrations.
@@ -864,9 +846,7 @@
                             <i class="bi bi-server"></i>
                         </div>
                         <div>
-                            <h4 class="title">
-                                <a href="#" class="stretched-link">Deployment & Server Setup</a>
-                            </h4>
+                            <h4 class="title">Deployment & Server Setup</h4>
                             <p class="description">
                                 Application deployment using Docker and Linux-based servers,
                                 including environment setup and runtime configuration.
@@ -880,9 +860,7 @@
                             <i class="bi bi-cpu"></i>
                         </div>
                         <div>
-                            <h4 class="title">
-                                <a href="#" class="stretched-link">Applied Machine Learning</a>
-                            </h4>
+                            <h4 class="title">Applied Machine Learning</h4>
                             <p class="description">
                                 Integration of ML features into applications, including prediction
                                 models and data-processing pipelines.
@@ -896,9 +874,7 @@
                             <i class="bi bi-database"></i>
                         </div>
                         <div>
-                            <h4 class="title">
-                                <a href="#" class="stretched-link">Database Design & Optimization</a>
-                            </h4>
+                            <h4 class="title">Database Design & Optimization</h4>
                             <p class="description">
                                 Efficient schema design, query optimization, and reliable
                                 data handling for scalable applications.
@@ -912,9 +888,7 @@
                             <i class="bi bi-brush"></i>
                         </div>
                         <div>
-                            <h4 class="title">
-                                <a href="#" class="stretched-link">Graphic Design (2D)</a>
-                            </h4>
+                            <h4 class="title">Graphic Design (2D)</h4>
                             <p class="description">
                                 Design of logos, brand assets, banners, social media creatives,
                                 business cards, and web/UI graphics with a focus on clarity
@@ -1108,16 +1082,17 @@
                                 </div>
                             </div>
 
-                            <iframe
+                            <iframe title="Map showing Indore, Madhya Pradesh, India"
                                 src="https://maps.google.com/maps?q=indore%2C%20madhya%20pradesh&t=&z=13&ie=UTF8&iwloc=&output=embed"
-                                frameborder="0" style="border: 0; width: 100%; height: 270px;" allowfullscreen=""
+                                style="border: 0; width: 100%; height: 270px;" allowfullscreen
                                 loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
                         </div>
                     </div>
 
                     <div class="col-lg-7">
-                        <form action="forms/contact.php" method="post" class="php-email-form" data-aos="fade-up"
-                            data-aos-delay="200">
+                        <p class="text-muted small">Submitting this form opens your email app; it does not send automatically.</p>
+                        <form id="contact-form" action="mailto:janish.pancholi11@gmail.com" method="post"
+                            enctype="text/plain" class="php-email-form" data-aos="fade-up" data-aos-delay="200">
                             <div class="row gy-4">
                                 <div class="col-md-6">
                                     <label for="name-field" class="pb-2">Your Name</label>
@@ -1142,10 +1117,9 @@
                                 </div>
 
                                 <div class="col-md-12 text-center">
-                                    <div class="loading">Loading</div>
-                                    <div class="error-message"></div>
-                                    <div class="sent-message">Your message has been sent. Thank you!</div>
                                     <button type="submit">Send Message</button>
+                                    <p id="contact-form-status" class="text-muted small mt-3" role="status"
+                                        aria-live="polite"></p>
                                 </div>
                             </div>
                         </form>
@@ -1191,7 +1165,6 @@
 
     <!-- Vendor JS Files -->
     <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-    <script src="assets/vendor/php-email-form/validate.js"></script>
     <script src="assets/vendor/aos/aos.js"></script>
     <script src="assets/vendor/typed.js/typed.umd.js"></script>
     <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>

@@ -640,8 +640,35 @@
         document.querySelector("#header").classList.toggle("header-show");
         headerToggleBtn.classList.toggle("bi-list");
         headerToggleBtn.classList.toggle("bi-x");
+        const isExpanded = headerToggleBtn.getAttribute("aria-expanded") === "true";
+        headerToggleBtn.setAttribute("aria-expanded", String(!isExpanded));
+        headerToggleBtn.setAttribute(
+            "aria-label",
+            isExpanded ? "Open navigation" : "Close navigation"
+        );
     }
     headerToggleBtn.addEventListener("click", headerToggle);
+
+    const contactForm = document.querySelector("#contact-form");
+    if (contactForm) {
+        contactForm.addEventListener("submit", (event) => {
+            event.preventDefault();
+
+            const formData = new FormData(contactForm);
+            const name = String(formData.get("name") ?? "").trim();
+            const email = String(formData.get("email") ?? "").trim();
+            const subject = String(formData.get("subject") ?? "").trim();
+            const message = String(formData.get("message") ?? "").trim();
+            const body = `${message}\n\nFrom: ${name}\nEmail: ${email}`;
+            const mailtoUrl =
+                `mailto:janish.pancholi11@gmail.com?subject=${encodeURIComponent(subject)}` +
+                `&body=${encodeURIComponent(body)}`;
+
+            document.querySelector("#contact-form-status").textContent =
+                "Your email app should open with your message. If it doesn't, email janish.pancholi11@gmail.com directly.";
+            window.location.href = mailtoUrl;
+        });
+    }
 
     /**
      * Hide mobile nav on same-page/hash links
@@ -831,10 +858,16 @@
             const techBadges = (project.techStack || [])
                 .map(t => `<span class="badge badge-tech me-1">${t}</span>`)
                 .join('');
+            const projectPreview = project.image
+                ? `<img class="project-preview" src="${project.image}" alt="${project.title} preview" loading="lazy" decoding="async">`
+                : `<div class="project-preview project-preview-placeholder" aria-hidden="true">
+                    <i class="bi bi-window-stack"></i>
+                  </div>`;
 
             projectElement.innerHTML = `
         <div class="proj-card d-flex flex-column gap-2 p-3 border rounded h-100 bg-white">
           <div class="flex-grow-1">
+            ${projectPreview}
             <h6 class="fw-semibold mb-1">${project.title}</h6>
             <p class="text-muted small mb-2">${project.description}</p>
             <div class="d-flex flex-wrap gap-1 mb-2">${techBadges}</div>
